@@ -477,7 +477,6 @@ system/priv-app/FotaAgent
 system/priv-app/ImsLogger
 system/priv-app/IpsGeofence
 system/priv-app/OdaService
-system/priv-app/OMCAgent5
 system/priv-app/OneDrive_Samsung_v3
 system/priv-app/PaymentFramework
 system/priv-app/SamsungCarKeyFw
@@ -515,7 +514,7 @@ system/priv-app/SamsungIntelliVoiceServices
 system/priv-app/SamsungExperienceService
 system/priv-app/SamsungCarKeyFw
 system/priv-app/SamsungBilling
-system/priv-app/RubinVersion38
+system/priv-app/RubinVersion36
 system/priv-app/PaymentFramework
 system/priv-app/OfflineLanguageModel_stub
 system/priv-app/DigitalWellbeing
