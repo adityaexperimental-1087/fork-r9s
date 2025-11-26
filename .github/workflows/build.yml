@@ -2,14 +2,15 @@ name: Build PeaceROM
 
 on:
   workflow_dispatch:
+  pull_request:
+  push:
+    branches:
+      - 'e2sxxx-sixteen'
 
 permissions:
   contents: read
   actions: write
   
-branches:
- - 'e2sxxx-sixteen'
-
 jobs:
   build:
     runs-on: ubuntu-24.04
